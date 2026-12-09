@@ -8,4 +8,3 @@ console.log(fullname);
 console.log(age);
 console.log(price);
 console.log(x);
-console.log(y);
